@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>English Club</title>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@500;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header><h1>English Club</h1><button id="logout" hidden>Se déconnecter</button></header>
+<nav id="nav" hidden></nav>
+<main>
+  <p id="msg" role="status"></p>
+  <form id="auth" class="card" hidden>
+    <h2 id="authTitle">Connexion</h2>
+    <input id="name" placeholder="Prénom et nom" minlength="2" maxlength="40" hidden>
+    <input id="email" type="email" placeholder="Adresse e-mail" required>
+    <input id="pass" type="password" placeholder="Mot de passe (6 caractères minimum)" minlength="6" required>
+    <button id="go">Se connecter</button>
+    <button type="button" class="link" id="switch">Créer un compte</button>
+    <button type="button" class="link" id="reset">Mot de passe oublié ?</button>
+  </form>
+  <section id="view"></section>
+</main>
+<script type="module" src="app.js"></script>
+</body>
+</html>
