@@ -3,12 +3,13 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>English Club</title>
+<title>English Club, Lycée Commune 1 de Kédougou</title>
+<link rel="icon" href="logo.png">
 <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@500;800&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
-<header><h1>English Club</h1><button id="logout" hidden>Se déconnecter</button></header>
+<header><div class="brand"><img src="logo.png" alt="Logo du lycée"><div><h1>English Club</h1><span>Speak it. Live it. Share it.</span></div></div><button id="logout" hidden>Se déconnecter</button></header>
 <nav id="nav" hidden></nav>
 <main>
   <p id="msg" role="status"></p>
@@ -22,7 +23,30 @@
     <button type="button" class="link" id="reset">Mot de passe oublié ?</button>
   </form>
   <section id="view"></section>
+  <section id="club">
+    <h2>Le club</h2>
+    <article class="card">
+      <p>L’English Club du Lycée Commune 1 de Kédougou, c’est apprendre l’anglais en le vivant : learning by doing. Dans notre région, où travaillent des entreprises minières internationales, parler anglais ouvre des portes.</p>
+      <p><strong>Chaque samedi soir</strong> (environ 2 h 30, horaire à confirmer).</p>
+      <p><strong>Règle d’or :</strong> English only. Les erreurs sont bienvenues, les moqueries jamais.</p>
+    </article>
+    <details class="card"><summary>Les groupes d’activité</summary>
+      <p>Choisissez un groupe principal ; vous pourrez en découvrir un second.</p>
+      <ul><li>🎵 Music : chants, chorale, écriture de paroles</li><li>🎭 Drama : théâtre, saynètes, improvisation</li><li>🍲 Cooking : recettes présentées en anglais</li><li>🎨 Art : dessin, peinture, affiches, BD</li><li>🎙️ Media (proposé) : journal, podcast, interviews</li><li>🗣️ Debate &amp; Public Speaking (proposé) : débats, discours</li></ul>
+    </details>
+    <details class="card"><summary>Une séance type</summary>
+      <ul><li>Welcome &amp; Warm-up : 15 min</li><li>Mini-lesson : 20 min</li><li>Workshop en groupes : 75 min</li><li>Showcase : 25 min</li><li>Wrap-up : 15 min</li></ul>
+    </details>
+    <details class="card"><summary>L’année 2026-2027</summary>
+      <p>Les dates exactes seront publiées dans le calendrier.</p>
+      <ul><li><strong>Welcome</strong> (octobre à décembre) : lancement, Christmas Spirit Night</li><li><strong>Build</strong> (janvier à mars) : Who am I?, My Community, Women &amp; Girls in Action, English Day</li><li><strong>Connect</strong> (avril et mai) : Work &amp; Opportunities, Our Planet, Our Region, Career Day, Debate Cup</li><li><strong>Shine</strong> (juin) : Talent &amp; Culture Festival, certificats et prix</li></ul>
+    </details>
+    <details class="card"><summary>Toute l’année</summary>
+      <p>Word of the Week, English Corner, Pen Pals, Club Journal, Movie Night, Spelling Bee chaque mois, mentorat par les élèves de terminale.</p>
+    </details>
+  </section>
 </main>
+<footer>English Club, Lycée Commune 1 de Kédougou, Cellule d’anglais</footer>
 <script type="module" src="app.js"></script>
 </body>
 </html>

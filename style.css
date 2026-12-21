@@ -24,3 +24,21 @@ small{color:#59627a;display:block}
 .date span{display:block;background:var(--red);color:#fff}
 .event{display:flow-root}
 #msg:not(:empty){background:#fff;border-left:5px solid var(--red);padding:10px}
+
+/* Embellissements */
+body{background:linear-gradient(#e4e9f7,var(--bg) 320px) no-repeat var(--bg);min-height:100vh}
+header{padding:28px 16px;background:linear-gradient(120deg,#c8102e 0 72%,#fff 72% 75%,#012169 75%)}
+header h1{font-size:2.1rem}
+nav{box-shadow:0 2px 10px #0121691f;justify-content:safe center;z-index:1}
+h2{margin:22px 0 12px;font-size:1.45rem}
+#view>h2:has(+h2){background:var(--blue);color:#fff;padding:30px 20px;border-radius:16px;border-bottom:6px solid var(--red)}
+article.card{border-left:5px solid var(--blue);box-shadow:0 4px 14px #01216914}
+article.card:nth-child(even){border-left-color:var(--red)}
+form.card{border-top:5px solid var(--red)}
+#auth{max-width:420px;margin:24px auto;padding:24px;box-shadow:0 10px 30px #01216926}
+#auth button{width:100%;margin-top:8px}
+button:not(.link):hover{filter:brightness(1.1)}
+footer{text-align:center;padding:24px 16px;color:#59627a}
+.brand{display:flex;align-items:center;gap:12px;color:#fff}
+.brand img{width:64px;height:64px;border-radius:50%;background:#fff}
+summary{cursor:pointer;font-weight:700;color:var(--blue)}
