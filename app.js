@@ -50,7 +50,7 @@ onAuthStateChanged(auth, user => {
   stopMe?.(); stopMe = null; clear(); me = null; tab = ""; say("");
   $("auth").hidden = !!user; $("logout").hidden = !user; $("nav").hidden = true;
   if (!user) return;
-  $("auth").reset();
+  $("email").value = $("pass").value = $("name").value = "";
   const ref = doc(db, "users", user.uid);
   stopMe = onSnapshot(ref, snap => {
     if (!snap.exists()) {
